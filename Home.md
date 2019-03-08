@@ -13,7 +13,7 @@ The module has the next methods:
 |Name|Field type|Description|
 |---|---|---|
 |path|_string_|the path to start reading contents|
-|options|_Options[[Home:Objects:Options]]_|options (mode, recursive, stats, ignoreFolders...)|
+|options|_Options[[Home#Options]]_|options (mode, recursive, stats, ignoreFolders...)|
 |progress|_fnCallback_|callback with item data and progress info for each item|
 
 ### Returns:
