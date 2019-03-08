@@ -7,7 +7,7 @@ This table shows the DTO relation:
 |File/Folder|name|string|Ever|
 |File/Folder|path|string|Ever|
 |File/Folder|fullname|string|Ever|
-|File|extension|string|if extensions|
+|File/Folder|extension|string|if extensions|
 |File/Folder|isDirectory|boolean|if ignoreFolders, stats, recursive or mode TREE|
 |File|data|string(base64)|if readContent|
 |File|stats|[stats](https://nodejs.org/api/fs.html#fs_class_fs_stats)|if stats|
