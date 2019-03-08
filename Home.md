@@ -5,34 +5,34 @@ As non blocking module it is perfect to be used in any javascript based Desktop 
 ## Main methods
 The module has the next methods:
 
-|list|Returns a javascript object with directory items information (non blocking async with Promises)|
+|list|Returns a Promise object with directory items information|
 |---|---|
 
 ### Parameters:
 
-|Name|Type|Description|
+|Name|Field type|Description|
 |---|---|---|
 |path|_string_|the path to start reading contents|
-|options|_Options_|options (mode, recursive, stats, ignoreFolders...)|
+|options|_Options[[Home:Options]]_|options (mode, recursive, stats, ignoreFolders...)|
 |progress|_fnCallback_|callback with item data and progress info for each item|
 
 ### Returns:
 
 An array of File/Folder objects
 
-## DTO objects
-The returned array contains `File` and `Folder` objects with the next structure:
+## Objects
+
 ### File:
 
 |Field name|Field type|Description|
 |---|---|---|
-|name|string|The filename of the file|
-|path|string|The path of the file|
-|fullname|string|The fullname of the file (path & name)|
-|extension <sup>1</sup>|string|The extension of the file in lowercase|
-|isDirectory <sup>2</sup>|boolean|Always false in files|
-|data <sup>3</sup>|string(base64)|The content of the file in a base64 string|
-|stats <sup>4</sup>|[stats](https://nodejs.org/api/fs.html#fs_class_fs_stats)|The stats (info) of the file|
+|name|_string_|The filename of the file|
+|path|_string_|The path of the file|
+|fullname|_string_|The fullname of the file (path & name)|
+|extension <sup>1</sup>|_string_|The extension of the file in lowercase|
+|isDirectory <sup>2</sup>|_boolean_|Always false in files|
+|data <sup>3</sup>|_string_(base64)|The content of the file in a base64 string|
+|stats <sup>4</sup>|_[stats](https://nodejs.org/api/fs.html#fs_class_fs_stats)_|The stats (info) of the file|
 ### Folder:
 
 |Field name|Field type|Description|
