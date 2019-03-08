@@ -2,6 +2,7 @@
 NPM Module to recursive read directory async (non blocking). Returns Promise. Configurable, with callback for extended filtering and progress status. Quiet, NO dependencies.
 As non blocking module it is perfect to be used in any javascript based Desktop applications.
 >This module uses Promises and can't be used in old javascript engines.
+
 ## Main methods
 The module has the next methods:
 
@@ -65,6 +66,8 @@ The module an be configured using the next object as parameter.
 |include|_string[]_|Positive filter the items: only items which DO (partially or completely) match one of the strings in the include array will be returned. Default: []|
 |exclude|_string[]_|Negative filter the items: only items which DO NOT (partially or completely) match any of the strings in the exclude array will be returned. Default: []|
 |readContent|_boolean_|Adds the content of the file into the item (base64 format). Default: false|
+
+## Functions
 
 ### fnProgressCallback:
 When a file or folder has been processed (adding Options) the next Function callback is triggered. It's helpfull to get a progress or work with the array items.
