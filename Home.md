@@ -60,6 +60,7 @@ All the objects used by the module are defined here:
 |isDirectory <sup>2</sup>|_boolean_|Always false in files|
 |data <sup>3</sup>|_string_(base64)|The content of the file in a base64 string|
 |stats <sup>4</sup>|_[stats](https://nodejs.org/api/fs.html#fs_class_fs_stats)_|The stats (info) of the file|
+|error <sup>6</sup>|_error_|If something goes wrong the error comes here|
 ### Folder:
 
 |Field name|Field type|Description|
@@ -70,12 +71,14 @@ All the objects used by the module are defined here:
 |extension <sup>1</sup>|string|The extension of the folder in lowercase|
 |isDirectory <sup>2</sup>|boolean|Always true in folders|
 |content <sup>5</sup>|File/Folder array|Array of File/Folder content|
+|error <sup>6</sup>|_error_|If something goes wrong the error comes here|
 
 - <sup>1</sup> exist when extensions = true
 - <sup>2</sup> exist when ignoreFolders = false, stats = true, readContent = true, recursive = true or mode = TREE
 - <sup>3</sup> exist when readContent = true
 - <sup>4</sup> exist when stats = true
 - <sup>5</sup> exist when recursive = true and mode = TREE
+- <sup>6</sup> exist when an exception has been reached
 ### Options:
 The module an be configured using the next object as parameter.
 
