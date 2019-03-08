@@ -1,6 +1,6 @@
 # Welcome to the recursive-readdir-async wiki!
 ## Relational table
-This table shows the relation between components, options, etc.:
+This table shows the DTO relation:
 
 |Object|Field name|Field type|Shows|
 |---|---|---|---|
@@ -10,5 +10,5 @@ This table shows the relation between components, options, etc.:
 |File|extension|string|if extensions|
 |File/Folder|isDirectory|boolean|if ignoreFolders, stats, recursive or mode TREE|
 |File|data|string(base64)|if readContent|
-|File|stats|stats|if stats|
-|Folder|content|File/Folder|if mode TREE and recursive|
+|File|stats|[stats](https://nodejs.org/api/fs.html#fs_class_fs_stats)|if stats|
+|Folder|content|File/Folder array|if mode TREE and recursive|
